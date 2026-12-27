@@ -7,6 +7,10 @@ Skill Gap Analysis & Personalized Roadmap Generator is a web-based application t
 
 The system analyzes the user's skills, identifies missing skills, and provides a personalized learning roadmap to help them improve their career readiness.
 
+## 🖥️ Project Homepage
+
+![Project Homepage](homepage.png)
+
 ## 👥 Project Information
 
 - **Project Type:** Team Project
@@ -15,6 +19,9 @@ The system analyzes the user's skills, identifies missing skills, and provides a
 
 ## 🤝 Team Members
 
+- [Member 1 A.Amala Jenifa]
+- [Member 2 V.Pesila]
+ 
 This project was developed collaboratively as part of our academic project work.
 
 ## 👩‍💻 My Role
