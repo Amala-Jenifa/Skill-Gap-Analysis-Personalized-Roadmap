@@ -17,16 +17,19 @@ The system analyzes the user's skills, identifies missing skills, and provides a
 - **Project Domain:** Web Development / Career Guidance
 - **Development:** Collaborative Team Effort
 
-## 🤝 Team Members
+## 👩‍💻 My Role & Contributions
 
-- [Member 1 A.Amala Jenifa]
-- [Member 2 V.Pesila]
- 
-This project was developed collaboratively as part of our academic project work.
+I was responsible for developing the following modules:
 
-## 👩‍💻 My Role
+- Profile Management
+- Career Role Selection
+- Skill Gap Analysis
+- Skill Matching
+- Personalized Learning Roadmap
+- Skill Analysis Report
 
-Contributed to the development of the Skill Gap Analysis & Personalized Roadmap Generator as a team member.
+I contributed to the development and implementation of these six modules as part of the team project.
+
 
 ## 🎯 Objectives
 
@@ -107,10 +110,8 @@ Open the local URL displayed in the terminal in your browser.
 
 This project aims to help students and job seekers understand their current skill levels, identify missing skills, and follow a structured learning path toward their desired careers.
 
-## 👩‍💻 Developed By
+## 🎓 Academic Project
 
-**Amala Jenifa**
-
-B.Sc Computer Science with Data Science Student
+Developed as a collaborative team project by B.Sc Computer Science with Data Science students.
 
 GitHub: [Amala-Jenifa](https://github.com/Amala-Jenifa)
